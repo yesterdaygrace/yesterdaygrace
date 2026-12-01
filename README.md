@@ -1,4 +1,4 @@
-<img src="assets/ui/header-grunge.svg" width="100%" alt="Kevin Chansa. Backend, databases, DevOps. Personnel file header in a grunge typewriter style.">
+<img src="assets/ui/header-grunge2.svg" width="100%" alt="Kevin Chansa. Backend, databases, DevOps. Personnel file header in a grunge typewriter style.">
 
 <p align="center">
   <img src="assets/ui/nav-title.svg" width="98%" alt="Navigate"><br>
@@ -130,5 +130,3 @@ flowchart LR
 </p>
 
 <img src="assets/ui/footer.svg" width="100%" alt="End of profile. Kevin Van Diesel Chansa, yesterdaygrace.">
-
-<p align="center"><sub>Header lettering traced from the Requiem 9 font by Peter Jonca (a Resident Evil 9 based font). Please credit the author if you reuse it.</sub></p>
