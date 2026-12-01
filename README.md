@@ -1,4 +1,4 @@
-<img src="assets/ui/header-y2k.svg" width="100%" alt="Kevin Chansa. Backend, databases, DevOps. Y2K icy blue header with a floating chrome orb.">
+<img src="assets/ui/header-dots.svg" width="100%" alt="Kevin Chansa. Backend, databases, DevOps. Animated square-dot header.">
 
 <p align="center">
   <img src="assets/ui/nav-title.svg" width="98%" alt="Navigate"><br>
