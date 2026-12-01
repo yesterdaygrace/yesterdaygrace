@@ -1,4 +1,4 @@
-<img src="assets/ui/header-grunge2.svg" width="100%" alt="Kevin Chansa. Backend, databases, DevOps. Personnel file header in a grunge typewriter style.">
+<img src="assets/ui/header-y2k.svg" width="100%" alt="Kevin Chansa. Backend, databases, DevOps. Y2K icy blue header with a floating chrome orb.">
 
 <p align="center">
   <img src="assets/ui/nav-title.svg" width="98%" alt="Navigate"><br>
