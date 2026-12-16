@@ -99,9 +99,9 @@
 
 <div align="center">
 
-<img width="60%" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=yesterdaygrace&show_icons=true&count_private=true&bg_color=0b0b0d&title_color=ffffff&text_color=d4d4d8&icon_color=86d3a6&hide_border=true" /><img width="39%" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yesterdaygrace&layout=compact&langs_count=8&bg_color=0b0b0d&title_color=ffffff&text_color=d4d4d8&icon_color=86d3a6&hide_border=true" />
+<img width="59%" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=yesterdaygrace&show_icons=true&count_private=true&hide_rank=true&custom_title=GITHUB.STATS&card_width=467&bg_color=0b0b0d&title_color=86d3a6&text_color=d4d4d8&icon_color=86d3a6&border_color=3f3f46&border_radius=6&font_family=monospace" /><img width="39%" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yesterdaygrace&layout=compact&langs_count=8&custom_title=TOP.LANGUAGES&bg_color=0b0b0d&title_color=86d3a6&text_color=d4d4d8&icon_color=86d3a6&border_color=3f3f46&border_radius=6&font_family=monospace" />
 
-<img width="100%" alt="Contribution streak" src="https://streak-stats.demolab.com?user=yesterdaygrace&hide_border=true&background=0b0b0d&ring=86d3a6&fire=86d3a6&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=86d3a6&sideLabels=a1a1aa&dates=71717a&stroke=27272a" />
+<br><br><img width="100%" alt="Contribution streak" src="https://streak-stats.demolab.com?user=yesterdaygrace&border=3f3f46&border_radius=6&background=0b0b0d&ring=86d3a6&fire=86d3a6&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=86d3a6&sideLabels=a1a1aa&dates=71717a&stroke=27272a" />
 
 <img width="100%" alt="Contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=yesterdaygrace&bg_color=0b0b0d&color=e4e4e7&line=86d3a6&point=ffffff&area=true&area_color=86d3a6&hide_border=true" />
 
